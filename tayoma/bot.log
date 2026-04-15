@@ -1,0 +1,93 @@
+2025-10-27 18:25:09,146 - INFO - config.config - Bot started polling
+2025-10-27 18:25:20,050 - INFO - config.config - User 1200488024 started the bot.
+2025-10-27 18:25:25,827 - INFO - config.config - User 1200488024 selected format: PDF
+2025-10-27 18:26:13,038 - ERROR - config.config - File handling error: 'Message' object has no attribute 'bot'
+2025-10-27 18:27:18,582 - INFO - config.config - Bot started polling
+2025-10-27 18:27:22,774 - INFO - config.config - User 1200488024 started the bot.
+2025-10-27 18:27:26,793 - INFO - config.config - User 1200488024 selected format: PDF
+2025-10-27 18:27:30,858 - ERROR - config.config - File handling error: 'function' object has no attribute 'bot'
+2025-10-27 18:30:47,632 - INFO - config.config - Bot started polling
+2025-10-27 18:30:53,714 - INFO - config.config - User 1200488024 started the bot.
+2025-10-27 18:30:57,062 - INFO - config.config - User 1200488024 selected format: PDF
+2025-10-27 18:31:02,376 - INFO - config.config - User 1200488024 uploaded file: temp_files/EventRadar.pdf
+2025-10-27 18:36:49,989 - INFO - config.config - Bot started polling
+2025-10-27 18:36:52,662 - INFO - config.config - User 1200488024 started the bot.
+2025-10-27 18:36:57,056 - INFO - config.config - User 1200488024 selected format: PDF
+2025-10-27 18:37:00,844 - INFO - config.config - User 1200488024 uploaded file: temp_files/EventRadar.pdf
+2025-10-27 18:37:00,845 - INFO - config.config - Extracting text from temp_files/EventRadar.pdf (format: .pdf)
+2025-10-27 18:37:01,428 - INFO - config.config - Extracted 7831 characters from PDF
+2025-10-27 18:37:01,428 - INFO - config.config - Extracted text length: 7831 characters
+2025-10-27 18:37:01,428 - INFO - config.config - Split into 2 parts
+2025-10-27 18:37:01,539 - INFO - config.config - Converting part 1/2 (length: 5000)
+2025-10-27 18:40:18,691 - INFO - config.config - Saved MP3 file: temp_files/EventRadar_part1.mp3
+2025-10-27 18:40:19,601 - INFO - config.config - Converting part 2/2 (length: 2831)
+2025-10-27 18:42:11,728 - INFO - config.config - Bot started polling
+2025-10-27 18:42:12,418 - INFO - config.config - User 1200488024 started the bot.
+2025-10-27 18:42:16,627 - INFO - config.config - User 1200488024 selected format: PDF
+2025-10-27 18:42:19,735 - INFO - config.config - User 1200488024 uploaded file: temp_files/EventRadar.pdf
+2025-10-27 18:42:19,736 - INFO - config.config - Extracting text from temp_files/EventRadar.pdf (format: .pdf)
+2025-10-27 18:42:20,321 - INFO - config.config - Extracted 7831 characters from PDF
+2025-10-27 18:42:20,321 - INFO - config.config - Extracted text length: 7831 characters
+2025-10-27 18:42:20,321 - INFO - config.config - Split into 8 parts
+2025-10-27 18:42:20,488 - INFO - config.config - Converting part 1/8 (length: 1000) - Attempt 1
+2025-10-27 18:42:20,488 - INFO - config.config - Creating gTTS object for part 1
+2025-10-27 18:42:20,488 - INFO - config.config - Saving MP3 file temp_files/EventRadar_part1.mp3
+2025-10-27 18:42:42,545 - INFO - config.config - Successfully saved MP3 file: temp_files/EventRadar_part1.mp3
+2025-10-27 18:42:43,322 - INFO - config.config - Converting part 2/8 (length: 1000) - Attempt 1
+2025-10-27 18:42:43,323 - INFO - config.config - Creating gTTS object for part 2
+2025-10-27 18:42:43,323 - INFO - config.config - Saving MP3 file temp_files/EventRadar_part2.mp3
+2025-10-27 18:43:04,883 - INFO - config.config - Successfully saved MP3 file: temp_files/EventRadar_part2.mp3
+2025-10-27 18:43:05,653 - INFO - config.config - Converting part 3/8 (length: 1000) - Attempt 1
+2025-10-27 18:43:05,654 - INFO - config.config - Creating gTTS object for part 3
+2025-10-27 18:43:05,655 - INFO - config.config - Saving MP3 file temp_files/EventRadar_part3.mp3
+2025-10-27 18:43:26,878 - INFO - config.config - Successfully saved MP3 file: temp_files/EventRadar_part3.mp3
+2025-10-27 18:43:27,623 - INFO - config.config - Converting part 4/8 (length: 1000) - Attempt 1
+2025-10-27 18:43:27,623 - INFO - config.config - Creating gTTS object for part 4
+2025-10-27 18:43:27,624 - INFO - config.config - Saving MP3 file temp_files/EventRadar_part4.mp3
+2025-10-27 18:43:47,139 - INFO - config.config - Successfully saved MP3 file: temp_files/EventRadar_part4.mp3
+2025-10-27 18:43:47,972 - INFO - config.config - Converting part 5/8 (length: 1000) - Attempt 1
+2025-10-27 18:43:47,973 - INFO - config.config - Creating gTTS object for part 5
+2025-10-27 18:43:47,974 - INFO - config.config - Saving MP3 file temp_files/EventRadar_part5.mp3
+2025-10-27 18:44:10,422 - INFO - config.config - Successfully saved MP3 file: temp_files/EventRadar_part5.mp3
+2025-10-27 18:44:11,206 - INFO - config.config - Converting part 6/8 (length: 1000) - Attempt 1
+2025-10-27 18:44:11,207 - INFO - config.config - Creating gTTS object for part 6
+2025-10-27 18:44:11,207 - INFO - config.config - Saving MP3 file temp_files/EventRadar_part6.mp3
+2025-10-27 18:44:32,062 - INFO - config.config - Successfully saved MP3 file: temp_files/EventRadar_part6.mp3
+2025-10-27 18:44:32,843 - INFO - config.config - Converting part 7/8 (length: 1000) - Attempt 1
+2025-10-27 18:44:32,844 - INFO - config.config - Creating gTTS object for part 7
+2025-10-27 18:44:32,845 - INFO - config.config - Saving MP3 file temp_files/EventRadar_part7.mp3
+2025-10-27 18:44:53,185 - INFO - config.config - Successfully saved MP3 file: temp_files/EventRadar_part7.mp3
+2025-10-27 18:44:53,941 - INFO - config.config - Converting part 8/8 (length: 831) - Attempt 1
+2025-10-27 18:44:53,942 - INFO - config.config - Creating gTTS object for part 8
+2025-10-27 18:44:53,943 - INFO - config.config - Saving MP3 file temp_files/EventRadar_part8.mp3
+2025-10-27 18:45:10,267 - INFO - config.config - Successfully saved MP3 file: temp_files/EventRadar_part8.mp3
+2025-10-27 18:48:37,335 - INFO - config.config - Bot started polling
+2025-10-27 18:50:44,705 - INFO - config.config - User 1200488024 started the bot.
+2025-10-27 18:50:50,287 - INFO - config.config - User 1200488024 selected format: PDF
+2025-10-27 18:53:07,306 - INFO - config.config - User 1200488024 uploaded file: temp_files/j.pdf
+2025-10-27 18:53:07,307 - INFO - config.config - Extracting text from temp_files/j.pdf (format: .pdf)
+2025-10-27 18:53:07,318 - INFO - config.config - Extracted 38 characters from PDF
+2025-10-27 18:53:07,318 - INFO - config.config - Extracted text length: 38 characters
+2025-10-27 18:53:07,318 - INFO - config.config - Split into 1 parts
+2025-10-27 19:37:22,623 - INFO - config.config - User 1200488024 started the bot.
+2025-10-27 19:37:25,772 - INFO - config.config - User 1200488024 started the bot.
+2025-12-11 19:57:18,941 - INFO - config.config - Bot started polling
+2025-12-11 19:57:20,048 - INFO - config.config - User 1200488024 started the bot.
+2025-12-11 19:57:33,321 - INFO - config.config - User 1200488024 selected format: PDF
+2025-12-11 19:57:35,911 - INFO - config.config - User 1200488024 uploaded file: temp_files/j.pdf
+2025-12-11 19:57:35,911 - INFO - config.config - Extracting text from temp_files/j.pdf (format: .pdf)
+2025-12-11 19:57:35,924 - INFO - config.config - Extracted 38 characters from PDF
+2025-12-11 19:57:35,925 - INFO - config.config - Extracted text length: 38 characters
+2025-12-11 19:57:35,925 - INFO - config.config - Split into 1 parts
+2025-12-11 20:40:05,548 - INFO - config.config - Bot started polling
+2025-12-11 20:40:11,922 - INFO - config.config - User 1200488024 started the bot.
+2025-12-11 20:40:11,948 - INFO - config.config - User 1200488024 started the bot.
+2025-12-11 20:40:12,183 - INFO - config.config - User 1200488024 started the bot.
+2025-12-11 20:40:39,818 - INFO - config.config - Bot started polling
+2025-12-11 20:40:43,211 - INFO - config.config - User 1200488024 started the bot.
+2025-12-11 20:40:49,130 - INFO - config.config - User 1200488024 selected format: PDF
+2025-12-11 20:40:51,826 - INFO - config.config - User 1200488024 uploaded file: temp_files/j.pdf
+2025-12-11 20:40:51,827 - INFO - config.config - Extracting text from temp_files/j.pdf (format: .pdf)
+2025-12-11 20:40:51,848 - INFO - config.config - Extracted 38 characters from PDF
+2025-12-11 20:40:51,848 - INFO - config.config - Extracted text length: 38 characters
+2025-12-11 20:40:51,848 - INFO - config.config - Split into 1 parts

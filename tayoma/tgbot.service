@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram PDF/FB2 to MP3 Bot
+After=network.target
+
+[Service]
+User=tgbot
+Group=tgbot
+WorkingDirectory=/home/tgbot/pdf_fb2_to_mp3_bot
+Environment="PATH=/home/tgbot/pdf_fb2_to_mp3_bot/venv/bin"
+ExecStart=/home/tgbot/pdf_fb2_to_mp3_bot/venv/bin/python main.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
